@@ -11,3 +11,5 @@ python3 -m http.server 8000
 ```
 
 Then visit `http://localhost:8000`. No build step, account, or paid service is required.
+
+The `main` branch is deployed to GitHub Pages by `.github/workflows/pages.yml`.
